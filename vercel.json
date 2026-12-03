@@ -9,12 +9,7 @@
   },
   "routes": [
     {
-      "src": "/css/(.*)",
-      "dest": "/demo/public/css/$1"
-    },
-    {
-      "src": "/favicon.ico",
-      "dest": "/demo/public/favicon.ico"
+      "handle": "filesystem"
     },
     {
       "src": "/(.*)",
