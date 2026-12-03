@@ -8,3 +8,6 @@ node_modules/
 .phpunit.cache/
 .phpunit.result.cache
 /package/composer.lock
+
+.vercel
+.env*
