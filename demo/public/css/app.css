@@ -91,3 +91,16 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .footer-inner{max-width:1080px;margin:0 auto;padding:16px 24px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media (max-width:640px){.grid{grid-template-columns:1fr}.header-inner{gap:12px}}
 .diff{table-layout:fixed}.diff th:first-child,.diff td:first-child{width:20%}
+
+/* Mobile (phone) layout */
+@media (max-width:640px){
+ .header-inner{padding:10px 16px;gap:8px 16px}
+ .nav{flex:1 1 100%;overflow-x:auto}
+ .nav a{white-space:nowrap}
+ .card{padding:18px}
+ .actions{flex-wrap:wrap}
+ table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+ .btn{min-height:42px}
+ input,select,textarea{font-size:16px}
+ pre,.code{overflow-x:auto;max-width:100%}
+}
