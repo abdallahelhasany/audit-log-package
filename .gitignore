@@ -1,0 +1,10 @@
+.DS_Store
+.env
+*.log
+*.sqlite
+*.sqlite-journal
+vendor/
+node_modules/
+.phpunit.cache/
+.phpunit.result.cache
+/package/composer.lock
