@@ -37,5 +37,10 @@
     "DB_DATABASE": "/tmp/database.sqlite",
     "VIEW_COMPILED_PATH": "/tmp/storage/framework/views",
     "SESSION_SECURE_COOKIE": "true"
+  },
+  "build": {
+    "env": {
+      "COMPOSER_MIRROR_PATH_REPOS": "1"
+    }
   }
 }
